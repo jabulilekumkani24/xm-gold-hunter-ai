@@ -1,0 +1,9 @@
+{
+  "name": "XM Gold Hunter AI",
+  "short_name": "Gold Hunter",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#100810",
+  "theme_color": "#130812",
+  "description": "Pink and black trading control dashboard prototype."
+}
